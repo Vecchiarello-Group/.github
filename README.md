@@ -44,7 +44,7 @@ By combining physics-based simulations with modern artificial intelligence appro
   <img alt="AlphaFold" width="50px" src="logos/alphafold_logo.png"/>
   <img alt="PROPKA" width="50px" src="logos/propka_logo.png"/>
   <img alt="FreeSASA" width="50px" src="logos/freesasa_logo.png"/>
-  <img alt="SUNDIALS" width="50px" src="logos/sundials_logo.png"/>
+  <img alt="SUNDIALS" width="50px" src="Sundials.jpg"/>
 </p>
 
 ---
