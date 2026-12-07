@@ -1,35 +1,42 @@
 <p align="center">
-  <img src="https://github.com/cbilodeau2/BilodeauGroupColorScheme/blob/main/Logos/BG_Logo_Large.jpg" alt="Vecchiarello Lab Logo" width="400"/>
+  <img src="YOUR_LOGO_URL_HERE" alt="Vecchiarello Lab Logo" width="400"/>
 </p>
 
 ---
 
-🔬 In the **Bilodeau Group**, we explore the intersection between **molecular simulations**, **statistical physics**, and **artificial intelligence** to develop tools for discovering and designing new molecules, surfaces, and proteins with optimized properties.  
+🔬 In the **Vecchiarello Lab**, we leverage **computational chemistry**, **molecular simulations**, **machine learning**, and **data-driven molecular design** to accelerate the discovery of functional molecules and materials.
 
-Our core expertise lies in:  
-- **Molecular dynamics simulations** of soft matter systems  
-- **Artificial intelligence** for molecular property prediction and generation  
+Our research focuses on:
 
-This interdisciplinary toolset allows us to address important challenges in applications such as:  
-- Designing **biotherapeutics**  
-- Developing **novel separation materials**  
+- **Molecular dynamics simulations** and statistical mechanics
+- **Machine learning** for molecular property prediction
+- **AI-driven molecular and materials design**
+- **Computational modeling** of chemical and biological systems
 
----
+By combining physics-based simulations with modern artificial intelligence approaches, we address challenges in areas such as:
 
-### 👩‍🔬 [Camille Bilodeau](https://engineering.virginia.edu/faculty/camille-bilodeau)
-[![Nick Vecchiarello LinkedIn](https://img.shields.io/badge/Camille%20Bilodeau-LinkedIn-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/nick-vecchiarello-67686a59/)  
-
-
-
----
-
-### 🌐 Website  
-[![Bilodeau Group Website](https://img.shields.io/badge/Bilodeau%20Group-Website-brightgreen?style=for-the-badge)](https://bilodeau-group.com/)  
-[![Google Scholar](https://img.shields.io/badge/Google%20Scholar-Profile-blue?style=for-the-badge&logo=google&logoColor=white)](https://scholar.google.com/citations?user=hOj9jT4AAAAJ&hl=en)
+- **Drug discovery and biotherapeutic design**
+- **Sustainable materials development**
+- **Molecular recognition and separations**
+- **Next-generation functional materials**
 
 ---
 
-### 🛠️ Languages and Tools  
+### 👨‍🔬 [Nick Vecchiarello](YOUR_FACULTY_PAGE_URL)
+
+[![Nick Vecchiarello LinkedIn](https://img.shields.io/badge/Nick%20Vecchiarello-LinkedIn-blue?style=for-the-badge&logo=linkedin)](YOUR_LINKEDIN_URL)
+
+---
+
+### 🌐 Website
+
+[![Vecchiarello Lab Website](https://img.shields.io/badge/Vecchiarello%20Lab-Website-brightgreen?style=for-the-badge)](YOUR_WEBSITE_URL)
+
+[![Google Scholar](https://img.shields.io/badge/Google%20Scholar-Profile-blue?style=for-the-badge&logo=google&logoColor=white)](YOUR_GOOGLE_SCHOLAR_URL)
+
+---
+
+### 🛠️ Languages and Tools
 
 <p align="center">
   <img alt="Python" width="50px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg"/>
@@ -38,4 +45,10 @@ This interdisciplinary toolset allows us to address important challenges in appl
   <img alt="RDKit" width="50px" src="https://avatars.githubusercontent.com/u/2018047?v=4"/>
   <img alt="GROMACS" width="50px" src="logos/gromacs_logo.png"/>
   <img alt="AMBER" width="50px" src="logos/amber_logo.png"/>
-</p>  
+</p>
+
+---
+
+### 📫 Connect With Us
+
+We are always interested in collaborating with researchers and students working at the intersection of computational chemistry, molecular simulation, and artificial intelligence.
