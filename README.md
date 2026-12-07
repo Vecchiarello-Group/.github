@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://github.com/cbilodeau2/BilodeauGroupColorScheme/blob/main/Logos/BG_Logo_Large.jpg" alt="Bilodeau Group Logo" width="400"/>
+  <img src="https://github.com/cbilodeau2/BilodeauGroupColorScheme/blob/main/Logos/BG_Logo_Large.jpg" alt="Vecchiarello Lab Logo" width="400"/>
 </p>
 
 ---
@@ -17,7 +17,7 @@ This interdisciplinary toolset allows us to address important challenges in appl
 ---
 
 ### 👩‍🔬 [Camille Bilodeau](https://engineering.virginia.edu/faculty/camille-bilodeau)
-[![Camille Bilodeau LinkedIn](https://img.shields.io/badge/Camille%20Bilodeau-LinkedIn-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/camille-bilodeau-63265158)  
+[![Nick Vecchiarello LinkedIn](https://img.shields.io/badge/Camille%20Bilodeau-LinkedIn-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/nick-vecchiarello-67686a59/)  
 
 
 
