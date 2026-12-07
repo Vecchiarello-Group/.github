@@ -32,7 +32,7 @@ By combining physics-based simulations with modern artificial intelligence appro
 
 [![Vecchiarello Lab Website](https://img.shields.io/badge/Vecchiarello%20Lab-Website-brightgreen?style=for-the-badge)]((https://www.vecchiarellolab.com/))
 
-[![Google Scholar]([https://img.shields.io/badge/Google%20Scholar-Profile-blue?style=for-the-badge&logo=google&logoColor=white](https://scholar.google.com/citations?hl=en&user=vxQYM8UAAAAJ))
+[![Google Scholar]([https://img.shields.io/badge/Google%20Scholar-Profile-blue?style=for-the-badge&logo=google&logoColor=white]((https://scholar.google.com/citations?hl=en&user=vxQYM8UAAAAJ))
 
 ---
 
